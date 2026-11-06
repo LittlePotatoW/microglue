@@ -1,0 +1,8 @@
+Third-party notices
+===================
+
+This repository includes or references third-party code and weights under different terms. See third_party_licenses/README.md and notices in source files and submodules.
+
+Original SuperPoint code and weights, obtained separately by users, have restrictive terms; the root Apache-2.0 license does not supersede them. Verify redistribution rights before publication.
+
+Components include Glue Factory, LightGlue, SuperPoint, ALIKED, Sacred, and DISK.

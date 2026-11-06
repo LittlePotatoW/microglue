@@ -1,0 +1,26 @@
+datasets:
+  # Paths are resolved relative to this file; all listed datasets are evaluated together.
+  - ...\MatEvalData\Class1
+  - ...\MatEvalData\Class2
+  - ...\MatEvalData\Class5
+  - ...\MatEvalData\Class6
+  - ...\MatEvalData\Class7
+  - ...\MatEvalData\Class0
+
+evaluation:
+  # Set max_edge to null to use images at their original sizes.
+  max_edge: 1024
+  trans_tol: 8.0
+  success_thresholds: [8.0, 13.0]
+  superpoint_cache: false
+  min_matches: 3
+  translation_method: binning
+  # Parameters for translation_method: binning.
+  binning:
+    bin_size: 5.0
+  # Parameters for translation_method: consensus.
+  consensus:
+    consensus_radius: 5.0
+    min_inliers: 3
+    max_refinement_iterations: 20
+  output_dir: output
