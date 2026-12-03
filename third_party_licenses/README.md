@@ -1,6 +1,6 @@
 # Third-party software and model notices
 
-The root Apache-2.0 license does not override separate third-party terms. Retain original notices in source files and submodules.
+Third-party components are subject to their own licenses, listed below. The project's root AGPL-3.0 license does not replace those terms. Retain original notices in source files and submodules.
 
 ## Original SuperPoint: separately obtained dependency
 

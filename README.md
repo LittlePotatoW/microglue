@@ -32,4 +32,6 @@ To be added.
 
 ## License and Acknowledgments
 
+This project is licensed under the [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0-only).
+
 This project is built on [Glue Factory](https://github.com/cvg/glue-factory) and [LightGlue](https://github.com/cvg/LightGlue). Third-party code and weights are subject to their respective licenses; see [NOTICE](NOTICE) and the [third-party license information](third_party_licenses/README.md).
