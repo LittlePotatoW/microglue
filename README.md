@@ -10,7 +10,7 @@ On a challenging test set of 600 image pairs, MicroGlue achieves success rates o
 
 ## Visualization
 
-![Matching and stitching results]()
+![Matching and stitching results](https://github.com/LittlePotatoW/microglue/releases/download/v.init/1.png)
 
 ## Requirements
 
